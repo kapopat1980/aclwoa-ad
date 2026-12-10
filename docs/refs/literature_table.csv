@@ -1,0 +1,21 @@
+key,dataset,classes,method,reported_result,split_level,limitation
+yagis2021,OASIS-derived; ADNI,2 (AD vs CN),2D CNN; slice- vs subject-level comparison,up to ~30% inflation from slice-level CV,both (compared),demonstrates leakage
+bansal2026clinpatch,OASIS-1,screening (AD vs non-AD),3D patch transformer + clinical token,0.898,subject-wise (stated),uses clinical scores as inputs
+frad2025attn,OASIS,not stated,CNN + spatial attention,97%,subject-level (stated),single dataset
+peerj2023stages,"ADNI, OASIS",2 (binary vs control),"3D CNN, siamese, ViT",~89% (AD vs CN),subject-based (stated in methods),binary tasks only
+elassy2024cnn,ADNI,"3, 4 and 5",two-branch CNN,99.57% (4-class),not stated,split level not reported
+pandey2024fmed,"ADNI, OASIS",3 (+ binary),transfer learning ResNet-101,98.21% (ADNI 3-class),not stated,split level not reported
+yaqoob2024,public MRI dataset (unnamed),not stated,ResNet-50 + self-attention + feature selection,99.9%,not stated,dataset and split not reported
+anicin2026,public AD dataset (unnamed),not stated,"CNN features + XGBoost/LightGBM, metaheuristic tuning",89.55%,not stated,dataset not named
+ieee_chabib2023,Kaggle 4-class,multi-class,curvelet transform + CNN,98.62%,image-level (dataset has no subject IDs),OASIS-derived slices
+ieee_fareed2022,Kaggle 4-class,4,custom CNN (ADD-Net) + oversampling,98.63%,image-level (dataset has no subject IDs),OASIS-derived slices
+velu2025swin,OASIS,multi-class,"EfficientNet-B0 + Swin, DCGAN",95.3%,not stated,synthetic augmentation
+kumar2024som,OASIS,2,SOM + fuzzy k-means segmentation,95.75%,not stated,binary only
+bukhari2026vit,ADNI,2 (AD vs CN),vision transformer,96.8%,not stated,binary only
+khan2024tnsre,MRI + PET (unnamed),multi-class,mixed-transformer segmentation + classification,98%,not stated,dataset not named
+ieee_kina2025,two imbalanced MRI datasets,5,EfficientNet + attention + SMOTE,not stated in abstract,not stated,SMOTE on images
+ieee_pusparani2023,ADNI,multi-class,hippocampal-landmark slice selection + ResNet-50,not stated in abstract,not stated,slice selection only
+ieee_pusparani2024,ADNI-1 (220 subjects),3,YOLO hippocampus detection,mAP 0.96,not stated,"detection, not staging"
+ieee_habuza2022,not named,"3 (CN, MCI, AD)",CNN normal-ageing deviation,AUC 0.9957,not stated,regression framing
+ieee_jamalullah2023,not named,not stated,DenseNet-121 + manta-ray-tuned network,not stated in abstract,not stated,metaheuristic tuning
+sci2024pet,OASIS-3,not stated,3D MRI + amyloid PET fusion,not stated in abstract,not stated,needs PET

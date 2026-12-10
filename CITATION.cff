@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "ACL-WOA: leakage-free evaluation of chaotic Lévy-flight whale optimisation for deep feature selection in Alzheimer's disease staging (code and results)"
+type: software
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-10"
+authors:
+  - family-names: Gondalia
+    given-names: Vivek
+    affiliation: "Faculty of Computer Applications, Marwadi University, Rajkot, Gujarat, India"
+  - family-names: Popat
+    given-names: Kalpesh
+    affiliation: "Faculty of Computer Applications, Marwadi University, Rajkot, Gujarat, India"
+    email: kapopat@gmail.com
+  - family-names: Parekh
+    given-names: Disha
+    affiliation: "Sardar Vallabhbhai Global University, Ahmedabad, Gujarat, India"
+keywords: [Alzheimer's disease, whale optimisation algorithm, feature selection, Lévy flight, data leakage, MRI]
